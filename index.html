@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#17172d"><meta name="description" content="برنامه‌ریز شخصی PLANORA">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+<title>PLANORA | برنامه‌ریز شخصی</title></head>
+<body><div class="layout">
+<aside class="sidebar" id="sidebar"><div class="brand"><div class="logo">P</div><div><b>PLANORA</b><small>PERSONAL PLANNER</small></div></div>
+<div class="nav-caption">مدیریت شخصی</div><nav>
+<button class="nav active" data-page="home">⌂ <span>داشبورد</span></button>
+<button class="nav" data-page="tasks">✓ <span>وظایف</span></button>
+<button class="nav" data-page="calendar">▦ <span>برنامه‌ریزی</span></button>
+<button class="nav" data-page="study">▤ <span>برنامه درسی</span></button>
+<button class="nav" data-page="goals">◎ <span>اهداف</span></button>
+<button class="nav" data-page="habits">✳ <span>عادت‌ها</span></button>
+<button class="nav" data-page="notes">▧ <span>یادداشت‌ها</span></button>
+<button class="nav" data-page="pomodoro">◷ <span>پومودورو</span></button>
+<button class="nav" data-page="stats">▥ <span>گزارش عملکرد</span></button>
+</nav><div class="side-bottom"><button id="theme" class="nav">☼ <span>تغییر پوسته</span></button><button id="backup" class="nav">⇧ <span>پشتیبان‌گیری</span></button><button id="restore" class="nav">⇩ <span>بازیابی اطلاعات</span></button><input id="restoreFile" type="file" accept="application/json" hidden><div class="local-note">🔒 اطلاعات فقط در همین مرورگر ذخیره می‌شود.</div></div></aside>
+<main><header><button id="menu" class="menu">☰</button><div><small class="muted">فضای شخصی شما</small><h1 id="title">داشبورد</h1></div><div class="head-right"><span id="dateNow" class="date"></span><button class="add" id="quickAdd">＋</button></div></header><section id="view"></section><footer>PLANORA <span>•</span> برنامه‌ریزی هوشمند، پیشرفت پیوسته</footer></main></div>
+<div class="overlay" id="overlay"><form class="dialog" id="taskForm"><div class="dialog-head"><h2>افزودن وظیفه</h2><button type="button" id="x" class="x">×</button></div>
+<label>عنوان وظیفه<input name="title" required maxlength="100" placeholder="مثلاً حل تمرین ریاضی"></label>
+<div class="two"><label>تاریخ<input type="date" name="date"></label><label>ساعت<input type="time" name="time"></label></div>
+<div class="two"><label>اولویت<select name="priority"><option value="medium">متوسط</option><option value="low">کم</option><option value="high">زیاد</option><option value="urgent">فوری</option></select></label><label>دسته‌بندی<input name="category" placeholder="درسی، شخصی..."></label></div>
+<label>توضیحات<textarea name="desc" rows="3" placeholder="جزئیات اختیاری"></textarea></label><button class="primary wide">ذخیره وظیفه</button></form></div>
+<script src="app.js"></script></body></html>
